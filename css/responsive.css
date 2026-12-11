@@ -1,0 +1,111 @@
+@media(max-width:1050px){.wrap{width:calc(100% - 64px)}
+.header .wrap{grid-template-columns:1fr 1fr auto}
+.nav{gap:17px}
+.logo{width:190px}
+.hero-title{gap:26px}
+.hero-main img{height:450px}
+.hero-side img{height:333px}
+.story .wrap{gap:28px}
+.story h2{font-size:58px}
+.contact .wrap{gap:50px}
+.contact h2{font-size:72px}
+}
+
+@media(max-width:700px){.wrap{width:calc(100% - 40px)}
+.header .wrap{height:72px;display:flex;justify-content:space-between}
+.header .nav,.header .btn{display:none}
+.logo{width:190px}
+.mobile-menu{display:block;border:0;background:none;font-size:26px;color:var(--green);min-width:44px;min-height:44px}
+.menu-panel.open{display:flex;gap:20px;flex-wrap:wrap;padding:12px 20px;border-bottom:1px solid var(--line)}
+.hero{padding:36px 0 30px}
+.hero-title{display:block;margin-bottom:26px}
+.hero-title .label{font-size:10px;margin-bottom:13px}
+h1{font-size:clamp(57px,13vw,77px);letter-spacing:-.05em}
+.hero-copy{margin-top:20px;padding:0;max-width:100%}
+.hero-copy p{font-size:15px;margin-bottom:0;line-height:1.6}
+.hero-copy .actions{display:none}
+.btn{min-height:48px;padding:0 15px;gap:13px;font-size:12px}
+.hero-images{grid-template-columns:1fr;gap:12px}
+.hero-main img{height:390px;object-position:center 48%}
+.hero-side{grid-template-columns:.85fr 1fr;grid-template-rows:auto;align-items:stretch}
+.hero-side img{height:150px}
+.side-caption{padding:15px;gap:5px}
+.side-caption h3{font-size:27px}
+.side-caption .label{font-size:9px}
+.circle{width:32px;height:32px;font-size:16px}
+.hero-meta{font-size:10px;gap:10px}
+.story{padding:52px 0}
+.story .wrap{display:grid;grid-template-columns:1fr 70px;gap:16px}
+.story .wrap>div{display:contents}
+.story .label{grid-column:1;grid-row:1;margin:0}
+.story-mark{margin-top:0!important}
+.story-mark{grid-row:1/3;grid-column:2;width:70px}
+.story h2{grid-column:1;grid-row:2;font-size:48px}
+.story p{grid-column:1/-1;font-size:15px}
+.section{padding:58px 0}
+.section-head{display:block;margin-bottom:25px}
+.section-head .label{margin-bottom:12px}
+h2{font-size:53px}
+.section-head p{margin-top:14px;font-size:15px}
+.stay-grid{grid-template-columns:1fr;gap:28px}
+.stay-card img,.stay-card:nth-child(2) img{height:270px}
+.card-meta{padding:15px 0}
+.card-meta h3{font-size:34px}
+.gallery-grid{grid-template-columns:1fr 1fr;gap:12px;align-items:start}
+.gallery-grid figure:nth-child(2){grid-column:2;grid-row:1/3}
+.gallery-grid img,.gallery-grid figure:nth-child(1) img{height:170px}
+.gallery-grid figure:nth-child(2) img{height:380px}
+.gallery-grid figcaption{font-size:10px;margin-top:6px}
+.contact{padding:56px 0}
+.contact .wrap{grid-template-columns:1fr;gap:32px}
+.contact h2{font-size:58px;margin-bottom:16px}
+.contact-link{padding:16px 0}
+.footer{padding:28px 0 95px}
+.footer .wrap{flex-direction:column;align-items:flex-start}
+.sticky{display:flex;gap:8px;position:fixed;bottom:0;left:0;right:0;background:var(--paper);padding:10px 16px max(10px,env(safe-area-inset-bottom));box-shadow:0 -3px 18px #0002;z-index:5}
+.sticky .btn{flex:1;justify-content:center}
+}
+
+
+/* Interaction and narrow-screen refinements. */
+@media(max-width:1050px){.hero-main .photo-open img{height:450px}
+}
+
+@media(max-width:850px) and (min-width:701px){.header .wrap{grid-template-columns:1fr auto;gap:24px}
+.header .nav,.header .btn{display:none}
+.logo{justify-self:start}
+.mobile-menu{display:block;border:0;min-width:44px;min-height:44px;justify-self:end}
+.menu-panel.open{display:flex;flex-wrap:wrap;gap:24px;padding:8px 32px;border-bottom:1px solid var(--line)}
+.hero-title{grid-template-columns:1.4fr 1fr}
+.hero-title h1{font-size:clamp(58px,8vw,76px)}
+.hero-copy .btn{padding:0 14px;gap:10px}
+.story .wrap{grid-template-columns:.55fr 1fr .85fr;gap:20px}
+.story h2{font-size:48px}
+.contact h2{font-size:64px}
+.section-head h2{font-size:64px}
+.side-caption h3{font-size:29px}
+}
+
+@media(max-width:700px){.hero-main .photo-open img{height:390px}
+.circle .ui-icon{width:16px;height:16px}
+.sticky .arrow .ui-icon{width:16px;height:16px}
+.lightbox-shell{padding:10px}
+.lightbox-stage{gap:4px;grid-template-columns:44px minmax(0,1fr) 44px}
+.lightbox-stage img{height:min(65dvh,600px)}
+.lightbox p{font-size:12px}
+.menu-panel.open{gap:4px 20px}
+.footer-links{flex-wrap:wrap}
+.sticky .btn{min-width:0}
+}
+
+@media(max-width:360px){.wrap{width:calc(100% - 32px)}
+.hero-title h1{font-size:53px}
+.section-head h2{font-size:46px}
+.contact h2{font-size:50px}
+.side-caption{padding:12px}
+.side-caption h3{font-size:24px}
+.story h2{font-size:43px}
+.hero-meta{align-items:flex-start}
+.sticky .btn{padding:0 8px;gap:7px}
+}
+
