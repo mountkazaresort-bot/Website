@@ -1,0 +1,16 @@
+/* Mount Kaza V2 — matches the approved HTML prototype */
+:root {
+ --green:#0B3B2B; --dark:#092F24; --paper:#F9F5EC; --ivory:#F5EAD6;
+ --sage:#8E9A6B; --ink:#302B25; --line:#D6D4C9; --clay:#B77A59;
+ --content-width:1280px; --section-gap:100px; --button-height:50px; --button-radius:3px;
+ --font-display:'EB Garamond','GFS Baskerville',Georgia,serif; --font-body:Inter,Arial,sans-serif;
+}
+.mk-button {display:inline-flex;align-items:center;justify-content:space-between;gap:22px;min-height:var(--button-height);border:1px solid var(--green);padding:0 22px;border-radius:var(--button-radius);font:600 13px/1.4 var(--font-body);text-decoration:none;color:var(--green);background:transparent;}
+.mk-button.primary {background:var(--green);color:var(--paper);}
+.mk-button svg {width:20px;height:20px;flex:none;}
+.mk-button:focus-visible {outline:2px solid var(--clay);outline-offset:4px;}
+@media(max-width:700px){:root{--section-gap:58px;--button-height:48px}.mk-button{padding:0 15px;gap:13px;font-size:12px;}}
+
+.mk-icon {width:24px;height:24px;flex:none;color:inherit;}
+.mk-icon.compact {width:16px;height:16px;}
+.mk-icon-button {min-width:44px;min-height:44px;display:inline-grid;place-items:center;}
