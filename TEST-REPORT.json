@@ -1,0 +1,54 @@
+{
+  "test_mode": "Chromium, standalone equivalent; local/external navigation restricted",
+  "desktop_pixel_match_percent": 99.89972128839469,
+  "mobile_hero_pixel_match_percent": 98.68399866326406,
+  "contact_url_generation_fixture": "passed, no outgoing contact",
+  "relative_asset_paths": "all checked",
+  "viewports": [
+    {
+      "viewport": 1440,
+      "page_height": 3867,
+      "no_horizontal_overflow": true,
+      "all_photos_loaded": true,
+      "gallery_and_contact_dialog": true,
+      "mobile_menu": false,
+      "js_errors": []
+    },
+    {
+      "viewport": 1024,
+      "page_height": 3770,
+      "no_horizontal_overflow": true,
+      "all_photos_loaded": true,
+      "gallery_and_contact_dialog": true,
+      "mobile_menu": false,
+      "js_errors": []
+    },
+    {
+      "viewport": 820,
+      "page_height": 3757,
+      "no_horizontal_overflow": true,
+      "all_photos_loaded": true,
+      "gallery_and_contact_dialog": true,
+      "mobile_menu": true,
+      "js_errors": []
+    },
+    {
+      "viewport": 390,
+      "page_height": 4202,
+      "no_horizontal_overflow": true,
+      "all_photos_loaded": true,
+      "gallery_and_contact_dialog": true,
+      "mobile_menu": true,
+      "js_errors": []
+    },
+    {
+      "viewport": 320,
+      "page_height": 4190,
+      "no_horizontal_overflow": true,
+      "all_photos_loaded": true,
+      "gallery_and_contact_dialog": true,
+      "mobile_menu": true,
+      "js_errors": []
+    }
+  ]
+}
